@@ -6,7 +6,7 @@ There are 2 stream strategy available on Rawon at the time of writing this wiki 
 
 ## Differences
 * YT-DLP
-  - This stream strategy needs Python
+  - This stream strategy needs Python (in v3, Windows and MacOS doesn't require Python)
   - Support about more than 100 sites
   - The audio is downloaded first, then played by the bot so there's no buffer while playing the audio. (It might took some time to switch between songs/audio.)
 
