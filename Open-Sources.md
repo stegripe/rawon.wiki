@@ -14,7 +14,7 @@
 - [TypeScript](https://github.com/microsoft/TypeScript)
 - [ESLint](https://github.com/eslint/eslint)
 - [TypeScript ESLint](https://github.com/typescript-eslint/typescript-eslint)
-- [Rahagia ESLint Config](https://github.com/Rahagia/eslint-config)
+- [Clytage ESLint Config](https://github.com/Clytage/eslint-config)
 - [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped)
 
 # Web
@@ -29,5 +29,5 @@
 - [TypeScript](https://github.com/microsoft/TypeScript)
 - [ESLint](https://github.com/eslint/eslint)
 - [TypeScript ESLint](https://github.com/typescript-eslint/typescript-eslint)
-- [Rahagia ESLint Config](https://github.com/Rahagia/eslint-config)
+- [Clytage ESLint Config](https://github.com/Clytage/eslint-config)
 - [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped)
