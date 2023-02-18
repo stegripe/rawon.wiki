@@ -1,1 +1,1 @@
-Welcome to the rawon wiki!
+Welcome to the Wiki of Rawon Discord bot.
