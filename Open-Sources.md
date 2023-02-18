@@ -17,7 +17,7 @@
 - [Clytage ESLint Config](https://github.com/Clytage/eslint-config)
 - [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped)
 
-# Web
+# Website
 ## Runtime
 - [React](https://github.com/facebook/react) (JS Framework)
 - [CodeMirror](https://github.com/codemirror/CodeMirror) (Code Block Interface)
