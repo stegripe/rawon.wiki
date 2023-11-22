@@ -14,7 +14,7 @@
 - [TypeScript](https://github.com/microsoft/TypeScript)
 - [ESLint](https://github.com/eslint/eslint)
 - [TypeScript ESLint](https://github.com/typescript-eslint/typescript-eslint)
-- [Clytage ESLint Config](https://github.com/Clytage/eslint-config)
+- [Stegripe ESLint Config](https://github.com/Stegripe/eslint-config)
 - [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped)
 
 # Website
@@ -29,5 +29,5 @@
 - [TypeScript](https://github.com/microsoft/TypeScript)
 - [ESLint](https://github.com/eslint/eslint)
 - [TypeScript ESLint](https://github.com/typescript-eslint/typescript-eslint)
-- [Clytage ESLint Config](https://github.com/Clytage/eslint-config)
+- [Stegripe ESLint Config](https://github.com/Stegripe/eslint-config)
 - [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped)
